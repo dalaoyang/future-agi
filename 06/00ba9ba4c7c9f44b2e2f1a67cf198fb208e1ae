@@ -1,0 +1,24 @@
+futureagi/evaluations/engine/params.py
+  s_45c5f7888a67ff::t_14f95a9284829c 4,40,89,94-96
+  s_45c5f7888a67ff::t_72d9fc6068539d 91-93
+futureagi/evaluations/engine/tests/test_optional_inputs.py
+  s_45c5f7888a67ff::t_e880bf8081d004 1-54
+futureagi/agentic_eval/core_evals/fi_evals/llm/custom_prompt_evaluator/evaluator.py
+  s_45c5f7888a67ff::t_954b440dc3416f 375,393,395
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "0600ba9ba4c7c9f44b2e2f1a67cf198fb208e1ae",
+  "prompts": {},
+  "sessions": {
+    "s_45c5f7888a67ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2699e-012f-7d41-859f-095a1bb20de3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "dalaoyang <yangyang@dalaoyang.cn>"
+    }
+  }
+}
