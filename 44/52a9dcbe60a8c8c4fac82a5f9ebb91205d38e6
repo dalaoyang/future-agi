@@ -1,0 +1,21 @@
+futureagi/ee/evals/llm/agent_evaluator/tests/test_grading_errors.py
+  s_e3ac681fb4db54::t_213c5b0fb9c110 558-597
+futureagi/ee/evals/llm/agent_evaluator/evaluator.py
+  s_e3ac681fb4db54::t_0b02d2c9fae388 1522-1531,1552-1553,1630
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "4452a9dcbe60a8c8c4fac82a5f9ebb91205d38e6",
+  "prompts": {},
+  "sessions": {
+    "s_e3ac681fb4db54": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27494-8beb-7403-b54c-ac2cebab644f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "dalaoyang <yangyang@dalaoyang.cn>"
+    }
+  }
+}
