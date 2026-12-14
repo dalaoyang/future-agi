@@ -1,0 +1,38 @@
+futureagi/model_hub/serializers/contracts.py
+  s_89218603302ab4::t_6e1be8214d0e75 3557-3568
+futureagi/model_hub/tests/test_evaluation_api.py
+  s_89218603302ab4::t_d0943ec94e33cd 519-538,542,553,555,557-564
+  s_89218603302ab4::t_6689f8caa7b8d7 539-541,549,554,556,565-573,575-576
+"futureagi/api_docs/develop-run-evals/Start Evals Run.bru"
+  s_89218603302ab4::t_2c2eb5bfd2208e 22-27
+futureagi/model_hub/tests/test_experiment_v2_feedback.py
+  s_89218603302ab4::t_4dd6f45354e30f 1341-1380
+futureagi/mcp_server/catalog/tools.yaml
+  s_89218603302ab4::t_3ed654540be8e5 54
+api_contracts/openapi/swagger.json
+  s_89218603302ab4::t_31013aad6ef8fe 154119
+frontend/src/api/contracts/openapi-contract.generated.js
+  s_89218603302ab4::t_c74c037c3fdffb 119426-119427
+frontend/src/generated/api-contracts/api.schemas.ts
+  s_89218603302ab4::t_1fa3f3a2434b47 11377
+frontend/src/generated/api-contracts/api.zod.ts
+  s_89218603302ab4::t_fa52f8420fa284 23630-23631
+futureagi/mcp_server/catalog/tools.generated.json
+  s_89218603302ab4::t_37c05071e6785d 422,444
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "d630ff52a2329377174704b52d87410b7e68aee7",
+  "prompts": {},
+  "sessions": {
+    "s_89218603302ab4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27468-bbb7-7882-a5c7-15f932c81363",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "dalaoyang <yangyang@dalaoyang.cn>"
+    }
+  }
+}
