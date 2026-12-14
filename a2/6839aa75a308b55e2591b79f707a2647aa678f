@@ -1,0 +1,37 @@
+frontend/scripts/generate-openapi-client.mjs
+  s_a6e410e521841b::t_efc136714c58ba 505
+futureagi/model_hub/views/separate_evals.py
+  s_a6e410e521841b::t_ae56e00d22abca 3771
+  s_a6e410e521841b::t_b6a8a68f94ec8e 89
+futureagi/model_hub/serializers/contracts.py
+  s_a6e410e521841b::t_f0c35400411e5d 4-5,1981-2003
+futureagi/tfc/tests/test_model_hub_api_contract_debt.py
+  s_a6e410e521841b::t_eb64e35196c4db 1567-1575,1581-1589
+  s_a6e410e521841b::t_2ba8f11afbc111 1576-1580
+api_contracts/openapi/swagger.json
+  s_a6e410e521841b::t_3d2cd944191a19 156702-156713
+frontend/src/api/contracts/__tests__/generated-eval-template-choices-contract.test.js
+  s_a6e410e521841b::t_0b065883e0a638 1-22
+frontend/src/api/contracts/openapi-contract.generated.js
+  s_a6e410e521841b::t_7405e28f9f60c3 139982,139984-139993
+frontend/src/generated/api-contracts/api.schemas.ts
+  s_a6e410e521841b::t_d2cfd164202d0f 12432-12438,12460
+frontend/src/generated/api-contracts/api.zod.ts
+  s_a6e410e521841b::t_6dd1cc6ae6c4b8 25012-25021
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8-2612112101.123",
+  "base_commit_sha": "a26839aa75a308b55e2591b79f707a2647aa678f",
+  "prompts": {},
+  "sessions": {
+    "s_a6e410e521841b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27495-e865-7560-bee5-8e1ebe83b235",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "dalaoyang <yangyang@dalaoyang.cn>"
+    }
+  }
+}
