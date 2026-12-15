@@ -117829,7 +117829,6 @@ export const OPENAPI_CONTRACT = Object.freeze({
         req_data_config: {
           title: "Req data config",
           type: "object",
-          default: {},
           properties: {
             id: {
               type: "string",

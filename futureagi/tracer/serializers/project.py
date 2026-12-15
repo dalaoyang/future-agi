@@ -278,6 +278,12 @@ class ProjectUserMetricsRequestSerializer(StrictInputSerializer):
         return validate_users_filter_capabilities(value)
 
 
+class UsersAggregateMetricConfigField(ObserveGraphMetricConfigField):
+    def get_default(self):
+        # Keep the view's omission fallback out of the schema: {} is invalid input.
+        return {}
+
+
 class ProjectUsersAggregateGraphDataRequestSerializer(StrictInputSerializer):
     project_id = serializers.UUIDField()
     interval = serializers.CharField(required=False, default="day", allow_blank=False)
@@ -285,7 +291,7 @@ class ProjectUsersAggregateGraphDataRequestSerializer(StrictInputSerializer):
     property = serializers.CharField(
         required=False, default="average", allow_blank=False
     )
-    req_data_config = ObserveGraphMetricConfigField(required=False, default=dict)
+    req_data_config = UsersAggregateMetricConfigField(required=False)
 
     def validate_filters(self, value):
         return validate_users_filter_capabilities(value)

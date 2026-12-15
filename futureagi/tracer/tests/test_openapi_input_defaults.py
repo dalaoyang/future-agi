@@ -39,12 +39,12 @@ def test_encoded_defaults_match_omission(
 
 
 def test_aggregate_graph_omission_is_not_an_explicit_empty_config():
-    # Characterize the remaining incompatible default; neither dropping required
-    # keys nor replacing its runtime value is a documentation-only correction.
     field = ProjectUsersAggregateGraphDataRequestSerializer().fields["req_data_config"]
     assert field.run_validation(serializers.empty) == {}
     with pytest.raises(serializers.ValidationError, match="id is required"):
         field.run_validation({})
+    with pytest.raises(serializers.ValidationError, match="type is required"):
+        field.run_validation({"id": "active_users"})
     schema = field_schema(field, query=False)
-    assert schema["default"] == {}
+    assert "default" not in schema
     assert schema["required"] == ["id", "type"]

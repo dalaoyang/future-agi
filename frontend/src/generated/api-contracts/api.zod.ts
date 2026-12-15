@@ -154913,9 +154913,6 @@ export const tracerProjectGetUsersAggregateGraphDataBodyFiltersItemGroupMax = 21
 export const tracerProjectGetUsersAggregateGraphDataBodyFiltersDefault = [];
 export const tracerProjectGetUsersAggregateGraphDataBodyPropertyDefault = `average`;
 
-export const tracerProjectGetUsersAggregateGraphDataBodyReqDataConfigDefault =
-  {};
-
 export const TracerProjectGetUsersAggregateGraphDataBody = zod.object({
   project_id: zod.string().uuid(),
   interval: zod
@@ -155011,7 +155008,7 @@ export const TracerProjectGetUsersAggregateGraphDataBody = zod.object({
         .describe("Stable Property Registry identity."),
       source: zod.enum(["traces", "sessions"]).optional(),
     })
-    .default(tracerProjectGetUsersAggregateGraphDataBodyReqDataConfigDefault),
+    .optional(),
 });
 
 export const tracerProjectGetUsersAggregateGraphDataResponseStatusDefault =
